@@ -1,8 +1,9 @@
 # MetaLeX on Armada
 
-Armada's proposal to run MetaLeX's Cybercorps contracts on Armada. Status: draft for review, 2026-11-09.
+Armada's proposals for integrating MetaLeX with Armada, published at [afdudley.github.io/metalex-on-armada](https://afdudley.github.io/metalex-on-armada/).
 
-[`index.html`](index.html) holds all of the documents below as one self-contained page. Open it in a browser.
+- **[`index.html`](index.html)** — *Ethereum L1 integration plan (pre-L2).* Opens directly on the clean per-engagement EVM address integration for MetaLeX on Ethereum L1 (funded and returned via Armada's shielded pool and `armada-nitro`), with a link to the later private-chain proposal. Authoritative Markdown source: [`AFDudley/armada-laconic/armada-metalex-plan.md`](https://github.com/AFDudley/armada-laconic/blob/main/armada-metalex-plan.md).
+- **[`private-chain.html`](private-chain.html)** — *Private-chain / watcher-party proposal (draft for review, 2026-11-09).* Holds all of the documents below as one self-contained page, with a link back to `index.html`.
 
 | File | Content |
 |---|---|
@@ -16,7 +17,7 @@ Armada's proposal to run MetaLeX's Cybercorps contracts on Armada. Status: draft
 
 ## Fonts
 
-`index.html` embeds two fonts:
+`index.html` and `private-chain.html` embed two fonts:
 
 | Font | License |
 |---|---|
